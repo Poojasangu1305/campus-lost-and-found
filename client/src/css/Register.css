@@ -1,0 +1,48 @@
+.register-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#7e8590,#68bccd);
+font-family:Arial, sans-serif;
+}
+
+.register-box{
+background:white;
+padding:40px;
+width:350px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.register-box h2{
+margin-bottom:20px;
+color:#0a0909;
+}
+
+.register-box input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:14px;
+}
+
+.register-box button{
+width:100%;
+padding:10px;
+margin-top:10px;
+background:#0b0b0b;
+border:none;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.register-box button:hover{
+background:#6081c9;
+}
